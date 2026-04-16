@@ -13,7 +13,7 @@ private:
 	int _Result = 0;
 	int _PreviousResult = 0;
 	string _ReturnType() {
-		switch(_Type){
+		switch (_Type) {
 		case CalType::Add:
 			return "Adding ";
 		case CalType::Divide:
@@ -25,14 +25,14 @@ private:
 		case CalType::ReturnToPrevios:
 			return "ReturnToPrevios ";
 		case CalType::Clear:
-			return "Clearing "; 
+			return "Clearing ";
 		default:
 			return "unknown";
 		}
 
 	}
 public:
-	
+
 	void Add(int input) {
 		_PreviousResult = _cal;
 		_cal = _cal + input;
@@ -66,7 +66,7 @@ public:
 		_cal = 0;
 		_Type = CalType::Clear;
 	}
-	
+
 
 	int GetFinalResult() {
 		return _cal;
@@ -79,7 +79,7 @@ public:
 		cout << "_Result After " << _ReturnType() << _Result << " is " << PreviousResult() << endl;
 	}
 	void PrintResult() {
-		cout <<"_Result After "<< _ReturnType() << _Result <<" is " << GetFinalResult() << endl;
+		cout << "_Result After " << _ReturnType() << _Result << " is " << GetFinalResult() << endl;
 	}
 
 
@@ -103,7 +103,7 @@ int main()
 	Calculator.PrintPreviousResult();
 	Calculator.Clear();
 	Calculator.PrintResult();
-	
+
 }
 
 
