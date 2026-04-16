@@ -3,6 +3,6 @@
 <ol>
   <li>Install C++ using any compiler</li>
   <li>Put the code </li>
-  <li>Launch the game (F5 if u are using VS)</li>
+  <li>Launch the Project (F5 if u are using VS)</li>
 </ol>
 
